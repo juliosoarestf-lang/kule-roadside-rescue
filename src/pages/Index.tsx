@@ -58,8 +58,8 @@ const Index = () => {
         <title>Kule Guincho, Guaianases e região - Auto socorro 24 horas</title>
         <meta name="description" content="Guincho 24 horas em Guaianases e região. Atendimento rápido e seguro para reboque, pane seca e acidentes. Atendemos toda Zona Leste de São Paulo." />
         <link rel="canonical" href="https://kuleguincho.com/" />
-        <meta property="og:title" content="Kule Guincho, Guaianases e região - Auto socorro 24h" />
-        <meta property="og:description" content="Guincho 24 horas em Guaianases e região Leste de SP" />
+        <meta property="og:title" content="KULE Guincho - Auto Socorro 24 Horas" />
+        <meta property="og:description" content="Atendimento 24/7 • São Paulo - SP" />
         <meta property="og:type" content="website" />
       </Helmet>
       
