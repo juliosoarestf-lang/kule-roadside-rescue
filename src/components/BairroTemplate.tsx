@@ -1,4 +1,6 @@
 import { Helmet } from "react-helmet";
+import { Link } from "react-router-dom";
+import { getZonaDoBairro, getBairrosVizinhos } from "@/data/bairros";
 
 interface BairroTemplateProps {
   bairro: string;
@@ -7,6 +9,8 @@ interface BairroTemplateProps {
 
 const BairroTemplate = ({ bairro, slug }: BairroTemplateProps) => {
   const whatsappLink = "https://wa.me/5511966227249?text=Olá%20Kulé,%20gostaria%20de%20solicitar%20guincho";
+  const zona = getZonaDoBairro(slug);
+  const vizinhos = getBairrosVizinhos(slug);
 
   return (
     <>
@@ -94,6 +98,38 @@ const BairroTemplate = ({ bairro, slug }: BairroTemplateProps) => {
               Guincho no {bairro} – São Paulo – Atendimento imediato.
             </p>
           </section>
+
+          <section className="mb-8">
+            <h2 className="text-2xl font-semibold mb-4">
+              Guincho em bairros próximos{zona ? ` da ${zona}` : ""}
+            </h2>
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
+              {vizinhos.map((vizinho) => (
+                <Link
+                  key={vizinho.slug}
+                  to={`/guincho-${vizinho.slug}`}
+                  className="bg-white border border-border rounded-xl px-4 py-3 text-sm md:text-base font-medium text-foreground hover:border-primary hover:text-primary hover:shadow-md transition-all"
+                >
+                  Guincho {vizinho.nome}
+                </Link>
+              ))}
+            </div>
+          </section>
+
+          <nav className="mb-8 flex flex-col sm:flex-row gap-3 sm:justify-center text-center">
+            <Link
+              to="/guincho-sao-paulo"
+              className="font-semibold text-primary hover:underline"
+            >
+              Ver todos os bairros de São Paulo
+            </Link>
+            <span aria-hidden="true" className="hidden sm:inline text-muted-foreground">
+              •
+            </span>
+            <Link to="/" className="font-semibold text-primary hover:underline">
+              Página inicial
+            </Link>
+          </nav>
 
           <section className="text-center py-8">
             <a

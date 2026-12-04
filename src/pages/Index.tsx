@@ -3,6 +3,7 @@ import { Helmet } from "react-helmet";
 import { Button } from "@/components/ui/button";
 import { TowRequestModal } from "@/components/TowRequestModal";
 import { GallerySection } from "@/components/GallerySection";
+import { CoberturaSection } from "@/components/CoberturaSection";
 import { trackClick } from "@/lib/clickTracker";
 import kuleLogo from "@/assets/kule-logo.png";
 import mobileCover from "@/assets/mobile-cover.jpg";
@@ -227,24 +228,7 @@ const Index = () => {
       <GallerySection />
 
       {/* Cities Section */}
-      <section className="py-16 md:py-24 px-4">
-        <div className="container mx-auto max-w-4xl text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-12">
-            Onde atendemos
-          </h2>
-          
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
-            {["Guaianases", "Itaquera", "Cidade Líder", "Tatuapé", "São Mateus"].map(city => <div key={city} className="bg-white border border-border rounded-xl p-6 hover:shadow-md transition-shadow">
-                <p className="text-lg font-medium text-foreground">{city}</p>
-                <p className="text-sm text-muted-foreground mt-1">São Paulo - SP</p>
-              </div>)}
-          </div>
-          
-          <p className="text-muted-foreground mt-8">
-            E região - consulte-nos para outras localidades
-          </p>
-        </div>
-      </section>
+      <CoberturaSection />
 
       {/* CTA Section */}
       <section className="py-16 md:py-24 px-4 bg-secondary/30">
