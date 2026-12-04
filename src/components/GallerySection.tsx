@@ -46,7 +46,7 @@ export const GallerySection = () => {
                     <img
                       src={image.src}
                       alt={image.alt}
-                      className="w-full h-[300px] object-cover"
+                      className="w-full h-[220px] min-[380px]:h-[260px] sm:h-[300px] object-cover"
                     />
                   </div>
                 </CarouselItem>

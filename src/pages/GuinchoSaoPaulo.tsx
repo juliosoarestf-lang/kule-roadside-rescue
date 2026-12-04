@@ -19,8 +19,8 @@ const GuinchoSaoPaulo = () => {
       </Helmet>
 
       <div className="min-h-screen bg-background text-foreground">
-        <main className="container mx-auto px-4 py-8 max-w-5xl">
-          <h1 className="text-3xl md:text-4xl font-bold mb-6">
+        <main className="container mx-auto px-4 sm:px-6 py-6 sm:py-8 md:py-12 max-w-5xl">
+          <h1 className="text-[1.75rem] leading-tight sm:text-3xl md:text-4xl font-bold mb-6 break-words">
             Guincho em São Paulo – Atendimento em Todos os Bairros
           </h1>
 
@@ -62,12 +62,12 @@ const GuinchoSaoPaulo = () => {
             {Object.entries(bairrosPorZona).map(([zona, bairros]) => (
               <div key={zona} className="mb-8">
                 <h3 className="text-xl font-semibold mb-4">{zona}</h3>
-                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 sm:gap-3">
                   {bairros.map((bairro) => (
                     <Link
                       key={bairro.slug}
                       to={`/guincho-${bairro.slug}`}
-                      className="text-primary hover:underline"
+                      className="min-w-0 block rounded-lg border border-border px-2 sm:px-3 py-3 text-center text-xs sm:text-sm md:text-base leading-snug text-primary hover:border-primary hover:underline"
                     >
                       Guincho {bairro.nome}
                     </Link>
@@ -97,7 +97,7 @@ const GuinchoSaoPaulo = () => {
               href="https://wa.me/5511966227249?text=Olá%20Kulé,%20gostaria%20de%20solicitar%20guincho"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block bg-green-600 hover:bg-green-700 text-white font-bold py-4 px-8 rounded-lg text-lg transition-colors"
+              className="inline-block w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold py-4 px-4 sm:px-8 rounded-lg text-base sm:text-lg transition-colors"
             >
               Solicitar Guincho via WhatsApp
             </a>

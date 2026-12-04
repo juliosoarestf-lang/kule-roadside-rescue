@@ -31,8 +31,8 @@ const BairroTemplate = ({ bairro, slug }: BairroTemplateProps) => {
       </Helmet>
 
       <div className="min-h-screen bg-background text-foreground">
-        <main className="container mx-auto px-4 py-8 max-w-4xl">
-          <h1 className="text-3xl md:text-4xl font-bold mb-6">
+        <main className="container mx-auto px-4 sm:px-6 py-6 sm:py-8 md:py-12 max-w-4xl">
+          <h1 className="text-[1.75rem] leading-tight sm:text-3xl md:text-4xl font-bold mb-6 break-words">
             Guincho no {bairro} – Atendimento 24 Horas em São Paulo
           </h1>
 
@@ -103,12 +103,12 @@ const BairroTemplate = ({ bairro, slug }: BairroTemplateProps) => {
             <h2 className="text-2xl font-semibold mb-4">
               Guincho em bairros próximos{zona ? ` da ${zona}` : ""}
             </h2>
-            <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-2 sm:gap-3">
               {vizinhos.map((vizinho) => (
                 <Link
                   key={vizinho.slug}
                   to={`/guincho-${vizinho.slug}`}
-                  className="bg-white border border-border rounded-xl px-4 py-3 text-sm md:text-base font-medium text-foreground hover:border-primary hover:text-primary hover:shadow-md transition-all"
+                  className="min-w-0 min-h-12 flex items-center justify-center text-center break-words bg-white border border-border rounded-xl px-2 sm:px-4 py-3 text-xs sm:text-sm md:text-base font-medium text-foreground hover:border-primary hover:text-primary hover:shadow-md transition-all"
                 >
                   Guincho {vizinho.nome}
                 </Link>
@@ -136,7 +136,7 @@ const BairroTemplate = ({ bairro, slug }: BairroTemplateProps) => {
               href={whatsappLink}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block bg-green-600 hover:bg-green-700 text-white font-bold py-4 px-8 rounded-lg text-lg transition-colors"
+              className="inline-block w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold py-4 px-4 sm:px-8 rounded-lg text-base sm:text-lg transition-colors"
             >
               Solicitar Guincho via WhatsApp
             </a>

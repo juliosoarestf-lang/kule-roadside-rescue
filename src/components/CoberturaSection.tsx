@@ -25,12 +25,12 @@ export const CoberturaSection = () => {
               <h3 className="text-xl font-semibold text-foreground mb-4 border-b border-border pb-2">
                 {zona}
               </h3>
-              <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+              <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 sm:gap-3">
                 {bairros.map((bairro) => (
                   <Link
                     key={bairro.slug}
                     to={`/guincho-${bairro.slug}`}
-                    className="bg-white border border-border rounded-xl px-4 py-3 text-sm md:text-base font-medium text-foreground hover:border-primary hover:text-primary hover:shadow-md transition-all"
+                    className="min-w-0 min-h-12 flex items-center justify-center text-center break-words bg-white border border-border rounded-xl px-2 sm:px-4 py-3 text-xs sm:text-sm md:text-base font-medium text-foreground hover:border-primary hover:text-primary hover:shadow-md transition-all"
                   >
                     Guincho {bairro.nome}
                   </Link>

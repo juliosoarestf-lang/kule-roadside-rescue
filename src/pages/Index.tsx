@@ -65,7 +65,7 @@ const Index = () => {
       
       <div className="min-h-screen bg-background">
       {/* Fixed WhatsApp Button with Message Bubble - Mobile */}
-      <div className="fixed bottom-6 right-6 z-50 md:hidden flex items-end gap-3">
+      <div className="fixed bottom-6 right-4 sm:right-6 z-50 md:hidden flex items-end justify-end gap-2 sm:gap-3 max-w-[calc(100%-2rem)]">
         {/* Message Bubble */}
         {whatsappMessage && <div className="bg-white text-foreground px-4 py-3 rounded-2xl shadow-lg max-w-[200px] animate-fade-in" style={{
         animation: 'fade-in 0.5s ease-out'
@@ -84,9 +84,9 @@ const Index = () => {
 
       {/* Header */}
       <header className="fixed top-0 left-0 right-0 bg-background/95 backdrop-blur-sm border-b border-border z-40">
-        <div className="container mx-auto px-4 py-4 flex items-center justify-between">
-          <img src={kuleLogo} alt="KULE Guincho" className="h-12 md:h-16" />
-          <Button onClick={() => setIsModalOpen(true)} className="bg-primary hover:bg-primary/90 text-primary-foreground font-medium px-6 md:px-8 py-5 md:py-6 text-base md:text-lg transition-all duration-500">
+        <div className="container mx-auto px-4 py-3 sm:py-4 flex items-center justify-between gap-3">
+          <img src={kuleLogo} alt="KULE Guincho" className="h-10 sm:h-12 md:h-16 w-auto max-w-[38%] object-contain" />
+          <Button onClick={() => setIsModalOpen(true)} className="bg-primary hover:bg-primary/90 text-primary-foreground font-medium px-3 sm:px-6 md:px-8 py-3 sm:py-5 md:py-6 text-sm sm:text-base md:text-lg whitespace-nowrap transition-all duration-500">
             {headerButtonText}
           </Button>
         </div>
@@ -117,7 +117,7 @@ const Index = () => {
         </div>
         <div className="container mx-auto max-w-5xl text-center relative z-10">
           <div className="space-y-4 mb-8">
-          <h2 className="text-5xl md:text-6xl font-bold text-foreground">
+          <h2 className="text-4xl sm:text-5xl md:text-6xl leading-tight font-bold text-foreground">
               <span className="block text-animate-slide">Solicite</span>
               <span className="block text-animate-slide text-animate-delay-1 text-black md:text-primary">
                 Guincho
@@ -127,12 +127,12 @@ const Index = () => {
           
           
           
-          <p className="text-lg md:text-xl text-black mb-8 text-animate-slide text-animate-delay-2 font-semibold">
+          <p className="text-base sm:text-lg md:text-xl text-black mb-8 text-animate-slide text-animate-delay-2 font-semibold">
             Atendimento rápido e seguro onde você estiver
           </p>
 
           <div className="flex flex-col items-center gap-4 mb-12">
-            <Button onClick={() => { trackClick('solicitarGuincho'); setIsModalOpen(true); }} size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-6 py-5 text-base md:px-12 md:py-7 md:text-xl animate-fade-in relative overflow-hidden" style={{
+            <Button onClick={() => { trackClick('solicitarGuincho'); setIsModalOpen(true); }} size="lg" className="w-full max-w-sm sm:w-auto bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-4 sm:px-6 py-5 text-base md:px-12 md:py-7 md:text-xl animate-fade-in relative overflow-hidden" style={{
             animation: 'fade-in 0.6s ease-out, pulse-soft 1s ease-in-out 5s infinite'
           }}>
               <span className="relative z-10">Solicitar Guincho Agora</span>
@@ -143,7 +143,7 @@ const Index = () => {
             }} />
             </Button>
 
-            <Button asChild size="lg" variant="outline" className="border-2 border-foreground text-foreground hover:bg-foreground hover:text-background font-semibold px-6 py-5 text-base md:px-12 md:py-7 md:text-xl animate-fade-in">
+            <Button asChild size="lg" variant="outline" className="w-full max-w-sm sm:w-auto border-2 border-foreground text-foreground hover:bg-foreground hover:text-background font-semibold px-4 sm:px-6 py-5 text-base md:px-12 md:py-7 md:text-xl animate-fade-in">
               <a href="tel:11966227249" onClick={() => trackClick('ligueAgora')}>
                 Ligue agora
               </a>
@@ -237,7 +237,7 @@ const Index = () => {
             Solicite Agora
           </h2>
           
-          <Button onClick={() => setIsModalOpen(true)} size="lg" className="w-full bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-12 py-7 text-xl">
+          <Button onClick={() => setIsModalOpen(true)} size="lg" className="w-full bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-4 sm:px-12 py-5 sm:py-7 text-lg sm:text-xl">
             Solicitar Guincho
           </Button>
         </div>
